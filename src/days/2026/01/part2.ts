@@ -15,7 +15,7 @@ export default function solve(input: string): number {
 
     // Sort by amount, ascending
     const sortedArray = Array.from(containerIds)
-        .sort((a, b) => b[1] - a[1])
+        .sort((a, b) => a[1] - b[1])
         .map((s) => s[0]);
     if (!sortedArray[0] || !sortedArray[1] || !sortedArray[2]) {
         throw new Error('Less than three elements in file.');
