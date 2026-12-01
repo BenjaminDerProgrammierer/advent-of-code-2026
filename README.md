@@ -1,5 +1,7 @@
 # Advent of Code 2026
 
+Here you can find my solutions for Advent of Code 2026, in TypeScript.
+
 <!--- advent_readme_stars table --->
 ## 2026 Results
 
@@ -7,8 +9,6 @@
 | :------------------------------------------: | :----: | :----: |
 | [Day 1](https://adventofcode.com/2026/day/1) |   ⭐   |   ⭐   |
 <!--- advent_readme_stars table --->
-
-Here you can find my solutions for Advent of Code 2026, in TypeScript.
 
 ## Getting started
 
