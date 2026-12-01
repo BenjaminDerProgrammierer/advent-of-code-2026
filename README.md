@@ -1,6 +1,12 @@
 # Advent of Code 2026
 
 <!--- advent_readme_stars table --->
+## 2026 Results
+
+|                     Day                      | Part 1 | Part 2 |
+| :------------------------------------------: | :----: | :----: |
+| [Day 1](https://adventofcode.com/2026/day/1) |   ⭐   |   ⭐   |
+<!--- advent_readme_stars table --->
 
 Here you can find my solutions for Advent of Code 2026, in TypeScript.
 
@@ -8,9 +14,9 @@ Here you can find my solutions for Advent of Code 2026, in TypeScript.
 
 ### Prerequesites
 
-* Node.js
-* pnpm
-* an Advent of Code session cookie if you want input auto-downloading
+- Node.js
+- pnpm
+- an Advent of Code session cookie if you want input auto-downloading
 
 Run `pnpm install` to install dependencies;
 
