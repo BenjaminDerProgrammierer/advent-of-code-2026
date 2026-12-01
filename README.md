@@ -1,10 +1,23 @@
 # Advent of Code 2026
 
+<!--- advent_readme_stars table --->
+
 Here you can find my solutions for Advent of Code 2026, in TypeScript.
 
-To get started, run `pnpm install` to install dependecies, then place your input file from [Advent of Code](https://adventofcode.com/) at `data/input/<YEAR>/<DAY>/input.txt`, eg `data/input/2026/01/input.txt`.
+## Getting started
 
-Then, you can run e.g. `pnpm start -Y 2026 -d 1 --two` to solve Advent of Code. See below for CLI options.
+### Prerequesites
+
+* Node.js
+* pnpm
+* an Advent of Code session cookie if you want input auto-downloading
+
+Run `pnpm install` to install dependencies;
+
+If you want auto-downloading of input files, set your Advent of Code session cookie in `.aoc_session`.  
+Otherwise, place your input file from [Advent of Code](https://adventofcode.com/) at `data/input/<YEAR>/<DAY>/input.txt`, eg `data/input/2026/01/input.txt`.
+
+Then, you can run e.g. `pnpm start -Y 2026 -d 1 --two` to solve Advent of Code puzzles using my solutions. See below for all CLI options.
 
 ## CLI options
 

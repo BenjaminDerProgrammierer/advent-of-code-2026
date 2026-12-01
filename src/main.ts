@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { program } from 'commander';
+import downloadInput from './lib/download-input.js';
 
 program
     .option('-Y, --year <number>', 'Puzzle year. Defaults to 2026.')
@@ -29,16 +30,31 @@ type SolverFunction = (input: string) => number;
 async function getInput(year: string, day: string, isTestInput: boolean): Promise<string> {
     const inputPath = path.join(import.meta.dirname, '..', 'data', 'input', year, day.padStart(2, '0'), isTestInput ? 'test.txt' : 'input.txt');
 
-    return fs.readFile(inputPath, 'utf8').then((s) => s.trim());
+    try {
+        return fs.readFile(inputPath, 'utf8').then((s) => s.trim());
+    } catch {
+        console.error("Input file ", inputPath, " couldn't be read.")
+        process.exit(1);
+    }
 }
 
 async function getSolver(year: string, day: string, isPartTwo: boolean): Promise<SolverFunction> {
     const solverPath = path.join(import.meta.dirname, 'days', year, day.padStart(2, '0'), isPartTwo ? 'part2.js' : 'part1.js');
-
-    return import(solverPath).then((f) => f.default);
+    try {
+        return import(solverPath).then((f) => f.default);
+    } catch {
+        console.error("Solver file ", solverPath, " couldn't be read.")
+        process.exit(1);
+    }
 }
 
 async function solveDay(year: string, day: string, isTestInput: boolean = false, isPartTwo: boolean = false): Promise<number> {
+    try {
+        await downloadInput(parseInt(year, 10), parseInt(day, 10), false);
+    } catch (e) {
+        console.warn("Input couldn't be downloaded - input reading might fail", e)
+    }
+
     const input = await getInput(year, day, isTestInput);
     const solver = await getSolver(year, day, isPartTwo);
 

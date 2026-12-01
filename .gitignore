@@ -1,2 +1,3 @@
 node_modules
-data
+data/**/input.txt
+.aoc_session
