@@ -40,7 +40,7 @@ async function getInput(year: string, day: string, isTestInput: boolean, isPartT
         });
         return input.trim();
     } catch {
-        console.error("Input file ", inputPath, " couldn't be read.")
+        console.error('Input file ', inputPath, " couldn't be read.");
         process.exit(1);
     }
 }
@@ -50,7 +50,7 @@ async function getSolver(year: string, day: string, isPartTwo: boolean): Promise
     try {
         return import(solverPath).then((f) => f.default);
     } catch {
-        console.error("Solver file ", solverPath, " couldn't be read.")
+        console.error('Solver file ', solverPath, " couldn't be read.");
         process.exit(1);
     }
 }
@@ -59,7 +59,7 @@ async function solveDay(year: string, day: string, isTestInput: boolean = false,
     try {
         await downloadInput(parseInt(year, 10), parseInt(day, 10), false);
     } catch (e) {
-        console.warn("Input couldn't be downloaded - input reading might fail", e)
+        console.warn("Input couldn't be downloaded - input reading might fail", e);
     }
 
     const input = await getInput(year, day, isTestInput, isPartTwo);
