@@ -8,6 +8,7 @@ Here you can find my solutions for Advent of Code 2026, in TypeScript.
 |                     Day                      | Part 1 | Part 2 |
 | :------------------------------------------: | :----: | :----: |
 | [Day 1](https://adventofcode.com/2026/day/1) |   ⭐   |   ⭐   |
+| [Day 2](https://adventofcode.com/2026/day/2) |   ⭐   |   ⭐   |
 <!--- advent_readme_stars table --->
 
 ## Getting started
